@@ -15,7 +15,6 @@ Dataset: 'Hass' Avocado Ripening Photographic Dataset (Mendeley Data), DOI 10.17
 | `vida_util.py` | Modelos de vida útil restante con fin de vida E4 y E5. |
 | `analisis.py` | Tablas, figuras y tablas de la primera versión (las pruebas por imagen de McNemar fueron reemplazadas por las de `revision/`). |
 | `gradcam_cpu.py` | Mapas Grad-CAM de un modelo entrenado. |
-| `articulo/construir_sai.py` | Genera el Word con la plantilla SAI/IJACSA a partir de `articulo/articulo.md`. |
 | `GUIA.md` | Guía paso a paso para reproducir todo. |
 | `requirements.txt` | Dependencias (Python 3.12). |
 
@@ -29,4 +28,4 @@ Dataset: 'Hass' Avocado Ripening Photographic Dataset (Mendeley Data), DOI 10.17
 
 6. Análisis de la versión revisada: seguir el orden de `revision/README.md`.
 
-Versión 2.0. Licencia MIT (ver `LICENSE`).
+Versión 2.1. Licencia MIT (ver `LICENSE`).
